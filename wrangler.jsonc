@@ -1,0 +1,12 @@
+{
+  "name": "ha-app-installs",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ha-app-installs",
+      "database_id": "071bef0b-cd9f-4f35-9e39-1aa2bde0be77"
+    }
+  ]
+}
