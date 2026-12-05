@@ -1,0 +1,7 @@
+CREATE TABLE installs (
+  id TEXT PRIMARY KEY,
+  app TEXT NOT NULL,
+  version TEXT NOT NULL,
+  first_seen TEXT NOT NULL,
+  last_seen TEXT NOT NULL
+);
