@@ -357,7 +357,8 @@ export const STATS_PAGE = String.raw`<!DOCTYPE html>
      ["new-month", "New this month"], ["version", "Latest version"], ["on-latest", "% on latest"]].forEach(function (b) {
       var endpoint = location.origin + "/badge/" + a.app + "/" + b[0];
       var img = "https://img.shields.io/endpoint?url=" + encodeURIComponent(endpoint);
-      var md = "![" + b[1] + "](" + img + ")";
+      // Linked badge: clicking it on GitHub opens this app's tab.
+      var md = "[![" + b[1] + "](" + img + ")](" + location.origin + "/#" + a.app + ")";
       var row = el("div", { "class": "badge-row" });
       var pic = el("img", { src: img, alt: b[1] });
       row.appendChild(el("div")).appendChild(pic);
