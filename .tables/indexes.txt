@@ -1,0 +1,3 @@
+/* Optional: speeds up the stats queries once the table grows. */
+CREATE INDEX IF NOT EXISTS idx_installs_app_last_seen ON installs (app, last_seen);
+CREATE INDEX IF NOT EXISTS idx_installs_app_first_seen ON installs (app, first_seen);

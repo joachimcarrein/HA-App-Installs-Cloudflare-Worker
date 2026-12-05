@@ -8,5 +8,9 @@
       "database_name": "ha-app-installs",
       "database_id": "071bef0b-cd9f-4f35-9e39-1aa2bde0be77"
     }
-  ]
+  ],
+  // Daily snapshot of per-app counts into daily_stats (00:05 UTC).
+  "triggers": {
+    "crons": ["5 0 * * *"]
+  }
 }

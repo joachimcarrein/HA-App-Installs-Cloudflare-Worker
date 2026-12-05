@@ -1,0 +1,12 @@
+/* One row per app per day with aggregate counts only (no install IDs).
+   Filled by the worker's daily cron; powers the "active installs over time" chart.
+   day = YYYY-MM-DD (UTC) the counts describe; total = all installs ever seen;
+   active7 / active30 = installs that pinged in the 7 / 30 days up to that day. */
+CREATE TABLE daily_stats (
+  day      TEXT    NOT NULL,
+  app      TEXT    NOT NULL,
+  total    INTEGER NOT NULL,
+  active7  INTEGER NOT NULL,
+  active30 INTEGER NOT NULL,
+  PRIMARY KEY (day, app)
+);
